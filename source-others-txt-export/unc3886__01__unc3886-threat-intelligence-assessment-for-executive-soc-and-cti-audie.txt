@@ -1,0 +1,10 @@
+source: unc3886
+report: UNC3886 Threat Intelligence Assessment
+section: UNC3886: Threat Intelligence Assessment for Executive, SOC, and CTI Audiences
+section_level: 1
+section_index: 1
+original_file: UNC3886-Threat-Intel-Report.md
+
+# UNC3886: Threat Intelligence Assessment for Executive, SOC, and CTI Audiences
+
+**Disclaimer:** For educational and defensive training use only. This report is intended to support security research, threat analysis, and workshop exercises, and is not for unauthorized, offensive, or unlawful use.

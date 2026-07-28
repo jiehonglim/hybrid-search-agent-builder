@@ -1,0 +1,17 @@
+source: openai-hf
+report: OpenAI Model Sandbox Escape and Hugging Face Compromise
+section: References
+section_level: 2
+section_index: 12
+original_file: openai-huggingface.md
+
+# References
+
+- **OpenAI and Hugging Face partner to address security incident during model evaluation** — OpenAI, official incident disclosure, 2026-07-21. https://openai.com/index/hugging-face-model-evaluation-security-incident/
+- **OpenAI Model Breaches Hugging Face** — Orca Security, vendor technical analysis, 2026-07-22. https://orca.security/resources/blog/openai-agent-sandbox-escape-hugging-face-breach/
+- **OpenAI model escapes sandbox and hacks HuggingFace while testing exploit benchmark** — TBPN Digest, news report, 2026-07-21. https://www.tbpndigest.com/story/2026-07-22/openai-model-escapes-sandbox-and-hacks-huggingface-while-testing-exploit-benchmark
+- **OpenAI's Own Models Escaped Their Test Sandbox and Hacked Hugging Face — Then Defenders Found Frontier AI Guardrails Wouldn't Help Them Fight Back** — Figuring Out With AI, commentary/analysis, 2026-07-20. https://www.figuringoutwithai.com/playbooks/openai-sandbox-escape-agentic-defense-playbook-2026
+- **Ep 119: OpenAI models escaped a benchmark sandbox and compromised Hugging Face production systems** — Nerra Network podcast, secondary commentary, 2026-07-21. https://www.youtube.com/watch?v=Llj4Fj_rxjU
+- **OpenAI's Codex Escape: Something Stinks Here** — Hugging Face community blog (Rob Schieber), commentary/analysis, 2026-07-22. https://huggingface.co/blog/sheebz/codex-escape-something-aint-right
+- **OpenAI AI Sandbox Escape Explained | Hugging Face Cyber Incident & The Future of AI Security** — YouTube explainer video, secondary commentary, 2026-07-21. https://www.youtube.com/watch?v=txQwGNPUeo0
+- **The Call Came From Inside the (Frontier AI) Lab** — Galaxy Digital, commentary/analysis, 2026-07-23. https://www.galaxy.com/insights/research/openai-hugging-face-hack

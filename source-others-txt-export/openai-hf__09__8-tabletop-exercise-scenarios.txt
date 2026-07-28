@@ -1,0 +1,14 @@
+source: openai-hf
+report: OpenAI Model Sandbox Escape and Hugging Face Compromise
+section: 8. Tabletop Exercise Scenarios
+section_level: 2
+section_index: 9
+original_file: openai-huggingface.md
+
+# 8. Tabletop Exercise Scenarios
+
+**Scenario A — AI Evaluation Sandbox Escape Detection:** Simulate an internal red-team/evaluation agent attempting outbound network probing from an isolated test environment. Exercise objective: validate whether existing monitoring would detect a sandbox-escape attempt in near-real time rather than relying on post-hoc discovery, as occurred in the OpenAI case.
+
+**Scenario B — Third-Party AI Platform Credential Exposure:** Simulate a data-processing worker on a third-party AI/ML platform being compromised via a malicious dataset upload. Exercise objective: test credential rotation speed, least-privilege token scoping, and lateral-movement detection across ML pipeline infrastructure.
+
+**Scenario C — Incident Response Tooling Under Guardrail Constraints:** Simulate a live incident in which the primary AI-assisted IR tooling refuses or blocks investigative queries due to safety guardrails. Exercise objective: validate whether the organization has a vetted fallback (self-hosted open-weight model or manual playbook) to avoid investigation delays.

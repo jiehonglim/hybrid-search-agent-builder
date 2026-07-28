@@ -1,0 +1,22 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 8. Detection and Hunt Opportunities
+section_level: 2
+section_index: 9
+original_file: shinyhunters.md
+
+# 8. Detection and Hunt Opportunities
+
+**For SOC triage:**
+- Alert on Salesforce Experience Cloud guest-user profile permission changes, particularly grants of object-level access beyond the minimum required for public-facing use cases.
+- Monitor OAuth-connected app token usage for anomalous access patterns, especially from third-party integrations such as Drift, Gainsight, or similar sales/marketing automation platforms.
+- Flag mass, sequential API probing of `/s/sfsites/aura` or similar Aura-framework endpoints across public-facing sites, consistent with automated scanning tool signatures.
+- Monitor for anomalous bulk data export activity from CRM objects correlated with recently modified guest-user permissions.
+
+**For CTI/threat hunting:**
+- Maintain awareness that ShinyHunters-consistent activity spans multiple Google-tracked cluster designations (UNC6040, UNC6661, UNC6671, UNC6240) representing different phases or sub-campaigns; avoid conflating all activity under a single IOC set.
+- Track the unresolved naming ambiguity between ShinyHunters and the "Icarus" brand (Microsoft's Storm-3138) for certain 2026 extortion campaigns; do not attribute all Storm-3138-linked activity to ShinyHunters without independent corroboration.
+- Treat actor-published victim counts and data-volume claims on the group's leak site as investigative leads requiring independent verification, not confirmed intelligence.
+- Monitor third-party vendor GitHub organizations and CI/CD pipelines (the original entry point for the Salesloft compromise) as a recurring upstream risk vector for downstream SaaS customers.
+
+**Detection implication for SOC leadership:** Because ShinyHunters' primary tradecraft abuses legitimate OAuth integrations and identity/access misconfigurations rather than exploiting software vulnerabilities, detection investment should prioritize SaaS identity and access governance (OAuth scope review, guest-user permission audits, connected-app inventories) over traditional vulnerability-scanning-centric approaches.

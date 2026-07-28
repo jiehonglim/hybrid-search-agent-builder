@@ -1,0 +1,31 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 10. Knowledge Base Entries for AI Semantic Search Grounding
+section_level: 2
+section_index: 11
+original_file: shinyhunters.md
+
+# 10. Knowledge Base Entries for AI Semantic Search Grounding
+
+```
+actor: ShinyHunters
+aliases: ShinyCorp; UNC6240 (extortion phase, Google/Mandiant tracking); UNC6040 (initial-access phase, Google/Mandiant tracking); associated with "Scattered LAPSUS$ Hunters" ecosystem
+attribution_status: financially motivated cybercrime collective; suspected French-speaking membership (unconfirmed); not state-sponsored
+motivation: financial extortion via mass data theft, public leak-site pressure campaigns, and direct data sales
+first_observed: active since at least 2020; major public prominence from 2024 Snowflake customer database intrusions
+ecosystem_affiliation: operates within "Scattered LAPSUS$ Hunters," reportedly dividing labor with Scattered Spider (initial access) and LAPSUS$-affiliated actors (extortion amplification)
+campaign: Salesloft Drift OAuth token theft campaign (2025) — root access point for 200+ Salesforce customer instance compromises
+campaign: Gainsight breach (disclosed November 2025) — downstream exploitation of access obtained via the Salesloft Drift compromise
+campaign: AuraInspector campaign (January 2026 onward) — mass scanning of misconfigured Salesforce Experience Cloud guest-user permissions using modified Mandiant Aura Inspector tool
+campaign: Instructure/Canvas breaches (September 2025 and May 2026) — two separate breaches of the same victim via different vectors
+sector_targets: retail, technology, financial services, higher education, travel, telecom, gaming, media, government-adjacent organizations
+geography: global, with concentration in US and European enterprise/education victims; European Commission among claimed victims
+software_targeted: Salesforce CRM and Experience Cloud, Salesloft Drift, Gainsight, Snowflake, Google BigQuery (via stolen Anodot tokens), SharePoint, OneDrive, SSO platforms, Instructure Canvas, Oracle PeopleSoft
+tools: modified Aura Inspector (originally Mandiant open-source tool); stolen OAuth tokens; stolen Anodot tokens; public leak/extortion site; Telegram coordination channels; reported shinysp1d3r RaaS brand
+malware: none confirmed as primary vector; group relies predominantly on credential/token abuse and legitimate access rather than custom malware
+ttps_summary: OAuth token theft from compromised third-party vendor GitHub accounts; abuse of trusted vendor integrations; mass scanning for misconfigured guest-user permissions; vishing/social engineering for SSO credential access; bulk CRM data exfiltration via legitimate API access; public leak-site extortion with ransom deadlines
+mitre_attack_tactics: Initial Access (T1078.004, T1199, T1190, T1566); Credential Access (T1528); Collection (T1213); Exfiltration (T1567); Impact (T1657)
+detection_opportunities: Experience Cloud guest-user permission change monitoring; OAuth connected-app token usage anomaly detection; Aura-framework API endpoint scanning detection; bulk CRM data export anomaly detection
+response_considerations: prioritize SaaS identity and access governance over vulnerability-scanning-centric defense; audit and rotate third-party integration OAuth tokens regularly; treat actor-claimed victim/data-volume figures as unverified until independently confirmed; maintain awareness of multiple tracking designations (UNC6040, UNC6240, UNC6661, UNC6671) representing sub-phases of the same broader threat
+attribution_ambiguity: naming overlap exists between ShinyHunters and a related extortion brand "Icarus" (Microsoft Storm-3138) for certain 2026 campaigns (e.g., the "Klue" extortion campaign); some vendors attribute this activity to Icarus rather than ShinyHunters despite a Telegram account claiming the ShinyHunters name also taking credit
+```

@@ -1,0 +1,10 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: ShinyHunters: Threat Actor Assessment for Executive, SOC, and CTI Audiences
+section_level: 1
+section_index: 1
+original_file: shinyhunters.md
+
+# ShinyHunters: Threat Actor Assessment for Executive, SOC, and CTI Audiences
+
+**Disclaimer:** For educational and defensive training use only. This report is intended to support security research, threat analysis, and workshop exercises, and is not for unauthorized, offensive, or unlawful use.

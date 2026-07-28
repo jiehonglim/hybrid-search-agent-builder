@@ -1,0 +1,42 @@
+source: unc3886
+report: UNC3886 Threat Intelligence Assessment
+section: Footnote index (aligned to reference table)
+section_level: 2
+section_index: 17
+original_file: UNC3886-Threat-Intel-Report.md
+
+# Footnote index (aligned to reference table)
+
+[^1]: [Ghost in the Router: China-Nexus Espionage Actor UNC3886 Targets Juniper Routers](https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-targets-juniper-routers) — Mandiant/Google Cloud, 2025-03-12.
+
+[^2]: [Largest Multi-Agency Cyber Operation Mounted to Counter Threat Posed by APT Actor UNC3886](https://www.csa.gov.sg/news-events/press-releases/largest-multi-agency-cyber-operation-mounted-to-counter-threat-posed-by-advanced-persistent-threat--apt--actor-unc3886-to-singapore-s-telecommunications-sector/) — CSA/IMDA, 2026-02-09.
+
+[^3]: [Cloaked and Covert: Uncovering UNC3886 Espionage Operations](https://cloud.google.com/blog/topics/threat-intelligence/uncovering-unc3886-espionage-operations) — Mandiant/Google Cloud, 2024-06-19.
+
+[^4]: [UNC3886: Novel China-Nexus Cyber-Espionage Threat Actor](https://socprime.com/blog/unc3886-novel-china-nexus-cyber-espionage-threat-actor-exploits-fortinet-vmware-zero-days-custom-malware) — SOC Prime, 2024-06-19.
+
+[^5]: [UNC3886 (Threat Actor) — Malpedia](https://malpedia.caad.fkie.fraunhofer.de/actor/unc3886) — Fraunhofer FKIE, 2023-06-27.
+
+[^6]: [Chinese Espionage Group UNC3886 Found Exploiting CVE-2023-34048 Since Late 2021](https://cloud.google.com/blog/topics/threat-intelligence/chinese-vmware-exploitation-since-2021/) — Mandiant/Google Cloud, 2024-01-19.
+
+[^7]: [Singapore says cyber espionage group targeting critical infrastructure](https://www.reuters.com/world/china/singapore-says-cyber-espionage-group-targeting-critical-infrastructure-2025-07-18/) — Reuters, 2025-07-18.
+
+[^8]: [UNC3886 Tactics, Techniques, and Procedures: Full Technical Breakdown](https://www.picussecurity.com/resource/blog/unc3886-tactics-techniques-and-procedures-ttps-full-technical-breakdown) — Picus Security, 2025-08-12.
+
+[^9]: [UNC3886: A Full-Chain Attack Analysis](https://www.linkedin.com/pulse/unc3886-full-chain-attack-analysis-telecommunications-defenders-i2cec) — LinkedIn commentary, 2026-06-16.
+
+[^10]: [Modus Operandi Assessment — Velvet Ant / UNC3886](https://cyberwarrior76.substack.com/p/modus-operandi-assessment-velvet) — Substack CTI commentary, 2026-06-13.
+
+[^11]: [Sygnia uncovers Fire Ant espionage campaign](https://industrialcyber.co/ransomware/sygnia-uncovers-fire-ant-espionage-campaign-targeting-virtualization-infrastructure-with-unc3886-ties/) — Industrial Cyber (summarizing Sygnia), 2025-07-24.
+
+[^12]: [CVE-2024-20399 Detail](https://nvd.nist.gov/vuln/detail/cve-2024-20399) — NVD, 2024-07-01.
+
+[^13]: [Vulnérabilité dans Cisco NX-OS](https://cert.ssi.gouv.fr/avis/CERTFR-2024-AVI-0532/) — CERT-FR, 2024-07-01.
+
+[^14]: [What is UNC3886, the group that attacked Singapore's telcos](https://www.straitstimes.com/tech/what-is-unc3886-the-group-that-attacked-singapores-telco-infrastructure) — The Straits Times, 2026-02-08.
+
+[^15]: [Is Your Organization Safe from UNC3886's Attacks?](https://www.vectra.ai/modern-attack/threat-actors/unc3886) — Vectra AI.
+
+[^16]: [Cauldron Panda Adversary Profile](https://www.crowdstrike.com/en-us/adversaries/cauldron-panda/) — CrowdStrike, 2026-02-24.
+
+[^17]: [Singapore says China-backed hackers targeted its four largest phone companies](https://techcrunch.com/2026/02/10/singapore-china-backed-hackers-targeted-largest-phone-companies-salt-typhoon/) — TechCrunch, 2026-02-09.

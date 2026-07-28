@@ -1,0 +1,25 @@
+source: unc3886
+report: UNC3886 Threat Intelligence Assessment
+section: 6. Campaign Chronology
+section_level: 2
+section_index: 7
+original_file: UNC3886-Threat-Intel-Report.md
+
+# 6. Campaign Chronology
+
+| Date | Event | Source | Significance |
+|---|---|---|---|
+| Late 2021 | Earliest confirmed exploitation window for CVE-2023-34048 (VMware vCenter), later identified retroactively via forensic core-dump analysis | Mandiant/VMware joint investigation [^6] | Establishes UNC3886's operational start and its zero-day-before-disclosure pattern |
+| September 2022 | Mandiant discovers malware embedded in ESXi hypervisors, triggering the initial UNC3886 investigation | Mandiant [^3] | First forensic trigger point for the cluster |
+| January 2023 | Mandiant publishes detailed analysis of a FortiOS zero-day (CVE-2022-41328) exploitation, suspected UNC3886 | Mandiant [^3] | First public technical disclosure of the actor's network-device tradecraft |
+| Early-mid 2023 | Mandiant formally names and profiles UNC3886 as a China-nexus cyber espionage group | Mandiant [^3][^5] | Actor enters public threat intel taxonomy |
+| March 2023 onward | Mandiant tracks ongoing zero-day exploitation of Fortinet/VMware under internal designation "Campaign 23-022" | Mandiant [^3] | Confirms sustained, multi-year operational tempo |
+| January 2024 | Mandiant publishes detail on CVE-2023-34048 exploitation dating back to late 2021 | Mandiant/VMware [^6] | Demonstrates ~18-month unpatched zero-day exposure window |
+| June 2024 | Mandiant publishes "Cloaked and Covert" report detailing rootkits, TACACS+ credential theft (LOOKOVER), and VMCI-based backdoors (VIRTUALPIE, VIRTUALSHINE, VIRTUALSPHERE) | Mandiant [^3] | Reveals hypervisor-layer persistence architecture in depth |
+| 2024 (unspecified) | Parallel intrusion activity identified at a Singapore telecom operator, alongside a US aerospace manufacturer breach | Vectra/vendor synthesis [^15] | Early indicator of the campaign that would culminate in CYBER GUARDIAN |
+| March 2025 | Mandiant/Google Cloud reports UNC3886 deploying custom TinyShell-based backdoors on Juniper Junos OS routers | Mandiant/Google Cloud [^1] | Confirms expansion of custom backdoor tooling onto Juniper routing infrastructure |
+| 18 July 2025 | Singapore's Coordinating Minister for National Security K. Shanmugam publicly names UNC3886 as attacking national critical infrastructure | Reuters (quoting Minister Shanmugam) [^7]; later confirmed by CSA/IMDA [^2] | First direct government naming of UNC3886 against Singapore CII |
+| July 2025 | Sygnia discloses "Fire Ant" campaign against VMware ESXi/vCenter and F5 infrastructure, noting strong tradecraft alignment with UNC3886 | Sygnia [^11] | Independent corroboration of ongoing virtualization-layer tradecraft |
+| 9 February 2026 | CSA/IMDA jointly disclose Operation CYBER GUARDIAN: 11-month campaign against Singtel, StarHub, M1, SIMBA Telecom; confirm limited critical-system access and technical data theft | CSA/IMDA [^2]; corroborated by Straits Times [^14] and TechCrunch [^17] | Most detailed official confirmation of UNC3886 activity against a national telecom sector to date |
+
+Source-quality note: The CSA/IMDA press release  and Minister statements reported by Straits Times  constitute the primary official record; TechCrunch  and Reuters  are reputable secondary amplifiers corroborating but not independently verifying the government's technical claims. Vendor blog posts (Mandiant/Google Cloud, Sygnia, CrowdStrike ) are primary technical sources for malware/TTP claims but represent private-sector, not government-verified, attribution.[^1][^2][^3][^6][^7][^11][^14][^16][^17]

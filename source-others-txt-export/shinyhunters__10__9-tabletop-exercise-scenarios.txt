@@ -1,0 +1,16 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 9. Tabletop Exercise Scenarios
+section_level: 2
+section_index: 10
+original_file: shinyhunters.md
+
+# 9. Tabletop Exercise Scenarios
+
+**Scenario A — Third-Party OAuth Integration Compromise:** Simulate discovery that a marketing/sales automation vendor's OAuth tokens (e.g., a Drift- or Gainsight-style integration) have been compromised and used to access the organization's CRM data. Exercise objective: test token revocation speed, scope-of-access assessment, and customer notification decision timelines.
+
+**Scenario B — Guest User Permission Misconfiguration Discovery:** Simulate an internal audit discovering that a public-facing Experience Cloud (or equivalent) site has an overly permissive guest-user profile exposing CRM object data. Exercise objective: rehearse rapid permission remediation and determine whether unauthorized access already occurred, referencing the group's mass-scanning tradecraft.
+
+**Scenario C — Extortion Demand Response:** Simulate receipt of a public extortion threat referencing stolen customer data with a fixed payment deadline, consistent with ShinyHunters' publicly documented leak-site model. Exercise objective: test legal, communications, regulatory-notification, and negotiation-decision coordination under time pressure, including handling of unverified actor claims about data volume.
+
+**Scenario D — Repeat Targeting of the Same Organization:** Simulate a second, distinct intrusion against an organization previously breached by the same actor via a different vector (as occurred with Instructure/Canvas). Exercise objective: validate whether prior incident lessons (credential rotation, integration audits) were actually applied organization-wide, not just to the originally affected system.

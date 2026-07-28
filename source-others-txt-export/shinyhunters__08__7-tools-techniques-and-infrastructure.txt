@@ -1,0 +1,19 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 7. Tools, Techniques, and Infrastructure
+section_level: 2
+section_index: 8
+original_file: shinyhunters.md
+
+# 7. Tools, Techniques, and Infrastructure
+
+| Name | Type | Function |
+|---|---|---|
+| Aura Inspector (modified) | Modified open-source scanning tool (originally Mandiant-developed) | Mass scans public-facing Salesforce Experience Cloud sites and probes Aura framework API endpoints to identify and exploit excessive guest-user permissions |
+| Stolen OAuth tokens (Salesloft Drift) | Abused legitimate credential/token | Enables silent, authenticated-looking access to victim Salesforce instances without traditional malware |
+| Stolen Anodot tokens | Abused legitimate credential/token | Reportedly used to exfiltrate data from Google BigQuery instances |
+| Public leak/extortion site | Infrastructure (dark web/leak site) | Hosts victim listings, breach claims, and ransom deadlines as the group's primary extortion mechanism |
+| Telegram channels | Communication/coordination infrastructure | Used for public claims, recruitment of insiders, and coordination within the "Scattered LAPSUS$ Hunters" ecosystem |
+| shinysp1d3r (reported) | Reported ransomware-as-a-service brand | Exists as an associated brand, though 2026 revenue is assessed as primarily driven by OAuth/SSO credential-theft extortion rather than encryption-based ransomware |
+
+**Living-off-the-land / abuse-of-legitimate-access techniques:** reliance on stolen OAuth tokens and legitimate API access rather than custom malware for exfiltration; abuse of a security research tool (Aura Inspector) originally built for defenders to audit access-control misconfigurations; use of legitimate CRM query interfaces to enumerate and extract data once guest-user access is established; social engineering (vishing) targeting help desks and employees to obtain SSO/cloud credentials rather than exploiting technical vulnerabilities.

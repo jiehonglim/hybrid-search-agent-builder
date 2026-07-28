@@ -1,0 +1,22 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 4. Actor Profile
+section_level: 2
+section_index: 5
+original_file: shinyhunters.md
+
+# 4. Actor Profile
+
+| Attribute | Assessment | Confidence / Label |
+|---|---|---|
+| Primary designation | ShinyHunters | Confirmed (self-identified and vendor-tracked name) |
+| Known aliases / tracking designations | ShinyCorp; UNC6240 (extortion phase, Google/Mandiant); UNC6040 (initial-access phase, Google/Mandiant); sometimes referenced within "Scattered LAPSUS$ Hunters" | Assessed — some designations track sub-phases of activity rather than the group as a whole |
+| Broader ecosystem affiliation | Operates within "Scattered LAPSUS$ Hunters" alongside Scattered Spider and LAPSUS$-affiliated actors, reported via public Telegram channel | Assessed, moderate-to-high confidence |
+| Actor type | Financially motivated cybercrime collective (data theft and extortion, not ransomware-encryption-focused) | Confirmed |
+| Suspected composition | Suspected French-speaking members per one threat-profile source; broader membership and structure not independently confirmed | Unconfirmed / reported |
+| Motivation | Financial extortion via data theft, public leak-site pressure, and direct data sales | Confirmed |
+| First observed activity | Active since at least 2020; rose to prominence with 2024 Snowflake customer database intrusions | Confirmed |
+| Primary attack vectors | OAuth token theft via compromised third-party integrations (Salesloft Drift, Gainsight); mass scanning of misconfigured Salesforce Experience Cloud guest-user permissions; social engineering/vishing for initial access | Confirmed |
+| Primary targeted platforms | Salesforce CRM/Experience Cloud; other SaaS platforms (Snowflake, Google BigQuery via stolen Anodot tokens, SharePoint, OneDrive, SSO platforms) | Confirmed |
+| Primary targeted sectors | Retail, technology, financial services, higher education, travel, telecom, gaming, media, government-adjacent (European Commission) | Confirmed (via named victims) |
+| Notable named victims (claimed, confidence varies) | Snowflake customers (2024); Salesloft/Drift-linked Salesforce customers (200+ instances, 2025); Gainsight-linked customers; Instructure/Canvas (~275M student records claimed, ransom reportedly paid); Sysco (~61M Salesforce records claimed); Sony, AMD, Rockstar Games, Charter, Kemper, McGraw-Hill, Telus, European Commission, Carnival, ADT (~5.5M records) | Mixed: some vendor-confirmed via Google TIG, most based on actor's own extortion claims |

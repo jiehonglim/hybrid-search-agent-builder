@@ -1,0 +1,14 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 11. Intelligence Gaps and Collection Priorities
+section_level: 2
+section_index: 12
+original_file: shinyhunters.md
+
+# 11. Intelligence Gaps and Collection Priorities
+
+- **Gap 1:** The precise organizational boundaries and membership overlap between ShinyHunters, Scattered Spider, and LAPSUS$-affiliated actors within the "Scattered LAPSUS$ Hunters" ecosystem remain analytically unresolved; public claims of a "division of labor" are reported but not independently verified by law enforcement or vendor forensic attribution. Collection priority: monitor for law enforcement indictments or vendor deep-dive attribution reports clarifying membership structure.
+- **Gap 2:** Most victim counts and data-volume figures (e.g., "275 million records," "3.6 TB," "close to 1,000 organizations") originate from the actor group's own extortion claims and leak-site statements, not from independently verified victim disclosures in most cases. Collection priority: cross-reference claimed victims against confirmed breach notifications filed with regulators.
+- **Gap 3:** The relationship between ShinyHunters and the "Icarus" brand identified by Huntress and Datadog for certain 2026 campaigns (Storm-3138/Klue) is unresolved, with conflicting attribution claims via Telegram. Collection priority: monitor for a consolidated vendor attribution statement resolving this naming ambiguity.
+- **Gap 4:** The suspected French-speaking composition of the group is sourced from a single threat-profile vendor and has not been corroborated by law enforcement attribution or multiple independent sources. Collection priority: seek corroboration from law enforcement statements or additional independent CTI vendor reporting.
+- **Gap 5:** The full scope of the group's use of the reported "shinysp1d3r" ransomware-as-a-service brand versus its primary credential-theft/extortion business model is not clearly delineated in available reporting. Collection priority: monitor for technical malware analysis distinguishing ransomware-deployment incidents from pure data-theft extortion incidents attributed to the group.

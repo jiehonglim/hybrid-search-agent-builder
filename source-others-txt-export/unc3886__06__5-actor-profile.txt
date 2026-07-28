@@ -1,0 +1,21 @@
+source: unc3886
+report: UNC3886 Threat Intelligence Assessment
+section: 5. Actor Profile
+section_level: 2
+section_index: 6
+original_file: UNC3886-Threat-Intel-Report.md
+
+# 5. Actor Profile
+
+| Attribute | Assessment | Confidence / Label | Source |
+|---|---|---|---|
+| Primary designation | UNC3886 (Mandiant/Google Cloud uncategorized cluster naming convention) | Confirmed (naming convention) | [^1][^3] |
+| Known aliases | CAULDRON PANDA (CrowdStrike); tooling/TTP overlap asserted with Velvet Ant and Fire Ant (Sygnia) | Assessed — alias equivalence, not proven identity | [^16][^10][^11] |
+| MITRE ATT&CK Group ID | Referenced informally as overlapping clusters in third-party writeups; no official MITRE ATT&CK group page confirmed in primary sourcing reviewed | Unconfirmed / gap | [^10] |
+| Sponsor / nexus | China-nexus state-sponsored espionage actor | Assessed, high confidence (multiple independent vendors) | [^1][^16] |
+| Motivation | Intelligence collection; long-term strategic access | Assessed, high confidence | [^1][^3][^16] |
+| First observed | Malware on ESXi hypervisors, September 2022; earliest exploitation evidence (CVE-2023-34048) traced to late 2021 | Confirmed (vendor forensic dating) | [^3][^6] |
+| Public identification | Mandiant, early-to-mid 2023 | Confirmed | [^3][^5] |
+| Primary targeted regions | United States, Singapore, broader Southeast Asia, Oceania; secondary victims in Europe and Africa | Confirmed/Assessed (victim telemetry) | [^3][^15] |
+| Primary targeted sectors | Telecommunications, defense industrial base, aerospace, technology, government, energy/utilities; Picus (2025) adds healthcare and transportation | Assessed | [^3][^8][^15] |
+| Notable confirmed victims | Singapore's four national telcos (Singtel, StarHub, M1, SIMBA Telecom); a large unnamed US telecom (2023); a US aerospace manufacturer (2024) | Confirmed (Singapore); Assessed (others, per vendor reporting) | [^2][^15] |

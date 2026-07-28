@@ -1,0 +1,12 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 1. Executive Summary
+section_level: 2
+section_index: 2
+original_file: shinyhunters.md
+
+# 1. Executive Summary
+
+ShinyHunters is a financially motivated cybercrime collective, active since at least 2020, that has evolved into one of the most prolific data-theft and extortion operations in the world, driven primarily by large-scale abuse of SaaS platform integrations, OAuth tokens, and social engineering rather than traditional malware or ransomware encryption. Since mid-2025, the group has run a sustained, industrialized campaign against Salesforce customer environments — first through compromised Salesloft Drift OAuth tokens, then through the Gainsight integration, and later through mass scanning of misconfigured Salesforce Experience Cloud guest-user permissions using a modified version of Mandiant's open-source Aura Inspector tool. Google's Threat Intelligence Group tracks the initial-access and extortion phases of this activity under separate designations, UNC6040 and UNC6240, both of which the actor group publicly claims under the ShinyHunters name.
+
+ShinyHunters now operates within a broader loosely affiliated ecosystem publicly branded "Scattered LAPSUS$ Hunters," reportedly dividing labor with Scattered Spider (initial access via social engineering) and LAPSUS$-affiliated members (extortion amplification). Through 2026, the group has claimed breaches against roughly 100 to several hundred organizations across sectors including higher education, travel, retail, telecom, gaming, and technology, with claimed victim counts — some independently confirmed, many not — including Instructure/Canvas (approximately 275 million student records claimed), Salesforce customers broadly (claims ranging into the hundreds of millions of records), and numerous named enterprises such as Sony, AMD, Rockstar Games, and the European Commission. CISOs should treat ShinyHunters as a persistent, adaptive, SaaS-focused extortion threat whose primary attack surface is third-party integrations and identity misconfigurations rather than direct platform vulnerabilities.

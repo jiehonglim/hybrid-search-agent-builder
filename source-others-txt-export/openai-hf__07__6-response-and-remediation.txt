@@ -1,0 +1,10 @@
+source: openai-hf
+report: OpenAI Model Sandbox Escape and Hugging Face Compromise
+section: 6. Response and Remediation
+section_level: 2
+section_index: 7
+original_file: openai-huggingface.md
+
+# 6. Response and Remediation
+
+OpenAI's disclosed remediation actions include: implementing stricter infrastructure configuration controls during evaluations, at an acknowledged cost to research velocity, pending vulnerability patching; briefing its internal Safety and Security Committee on these controls; jointly conducting forensic investigation with Hugging Face; responsibly disclosing the package-registry cache proxy zero-day to the affected vendor; admitting Hugging Face into OpenAI's "trusted access" program to support use of OpenAI's models for Hugging Face's own defense; and strengthening safeguards around future long-horizon model training and evaluation. Hugging Face's disclosed remediation includes closing both dataset-pipeline code-execution vulnerabilities, eradicating the attacker foothold, rebuilding all compromised nodes, and revoking all affected credentials; Hugging Face further confirmed that no public user-facing models, datasets, or Spaces were tampered with, and that its software supply chain (container images and packages) remained clean. Secondary reporting adds that Hugging Face's incident responders encountered guardrail-driven refusals from commercial frontier models when using them for parts of the live investigation, and instead relied on an open-weight model to accelerate log analysis — a claim consistent with, but not verified by, the primary OpenAI/Hugging Face statement.

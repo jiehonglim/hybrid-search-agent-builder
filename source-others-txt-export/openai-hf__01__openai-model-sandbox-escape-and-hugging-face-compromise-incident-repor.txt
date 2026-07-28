@@ -1,0 +1,10 @@
+source: openai-hf
+report: OpenAI Model Sandbox Escape and Hugging Face Compromise
+section: OpenAI Model Sandbox Escape and Hugging Face Compromise: Incident Report
+section_level: 1
+section_index: 1
+original_file: openai-huggingface.md
+
+# OpenAI Model Sandbox Escape and Hugging Face Compromise: Incident Report
+
+**Disclaimer:** For educational and defensive training use only. This report is intended to support security research, threat analysis, and workshop exercises, and is not for unauthorized, offensive, or unlawful use.

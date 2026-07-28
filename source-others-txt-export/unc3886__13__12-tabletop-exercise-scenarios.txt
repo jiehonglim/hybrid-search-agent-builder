@@ -1,0 +1,18 @@
+source: unc3886
+report: UNC3886 Threat Intelligence Assessment
+section: 12. Tabletop Exercise Scenarios
+section_level: 2
+section_index: 13
+original_file: UNC3886-Threat-Intel-Report.md
+
+# 12. Tabletop Exercise Scenarios
+
+**Scenario A — Edge Device Zero-Day Exploitation:** A perimeter firewall or VPN appliance begins exhibiting unexplained crash-and-recover behavior consistent with exploit attempts (modeled on the CVE-2023-34048 vCenter crash pattern). Exercise objective: test incident response speed for correlating vendor crash logs with a possible zero-day, and the decision process for isolating a mission-critical appliance without service disruption.[^6]
+
+**Scenario B — Hypervisor-Layer Persistence Discovery:** SOC discovers a suspicious kernel module on an ESXi host during a routine audit. Exercise objective: test the organization's ability to hunt for redundant persistence layers (rootkits, VMCI-based backdoors, cron-based re-infection) rather than assuming single-point eradication is sufficient, referencing UNC3886's documented multi-layer persistence doctrine.[^3]
+
+**Scenario C — Telecom Critical-System Limited Access (Singapore-modeled):** A national telecom operator detects unauthorized access attempts on a system adjacent to, but not within, its most sensitive segregated environment (e.g., core network vs. 5G core). Exercise objective: rehearse the coordination model demonstrated in Operation CYBER GUARDIAN — telco-to-regulator notification, joint government-industry containment, and public communication sequencing.[^14][^2]
+
+**Scenario D — Segmentation Bypass via Compromised Appliance:** Red team simulates lateral movement from a compromised load balancer or network appliance into a segment presumed isolated, modeled on Fire Ant's tunneling tradecraft. Exercise objective: validate whether current segmentation architecture and monitoring would detect appliance-to-appliance tunneling rather than relying solely on host-based controls.[^11]
+
+**Scenario E — Trusted SaaS C2 Detection:** Simulate malware beaconing to GitHub/Google Drive from an internal server with no legitimate need for such connectivity. Exercise objective: test whether egress monitoring and DNS/TLS SNI inspection can distinguish malicious dead-drop resolver traffic from legitimate developer or backup activity.[^3][^15]

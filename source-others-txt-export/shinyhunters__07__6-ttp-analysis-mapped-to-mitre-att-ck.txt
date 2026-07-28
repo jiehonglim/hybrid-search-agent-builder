@@ -1,0 +1,23 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: 6. TTP Analysis Mapped to MITRE ATT&CK
+section_level: 2
+section_index: 7
+original_file: shinyhunters.md
+
+# 6. TTP Analysis Mapped to MITRE ATT&CK
+
+| Tactic | Technique ID | Technique Name | Evidence | Confidence |
+|---|---|---|---|---|
+| Initial Access | T1078.004 | Valid Accounts: Cloud Accounts | Use of stolen OAuth tokens from Salesloft Drift integration to access victim Salesforce instances without traditional credential theft | Confirmed |
+| Initial Access | T1199 | Trusted Relationship | Abuse of third-party vendor integrations (Salesloft Drift, Gainsight) as a trust pivot into customer Salesforce environments | Confirmed |
+| Initial Access | T1190 | Exploit Public-Facing Application | Mass scanning and abuse of misconfigured Salesforce Experience Cloud guest-user profiles via public-facing API endpoints | Confirmed |
+| Initial Access | T1566 | Phishing (including vishing) | Voice phishing (vishing) used to obtain access to SaaS/cloud applications, per multiple vendor threat profiles | Assessed |
+| Reconnaissance | — | Mass scanning of public-facing sites | Use of modified Aura Inspector tool to scan Experience Cloud sites and probe /s/sfsites/aura API endpoints for excessive guest permissions | Confirmed |
+| Credential Access | T1528 | Steal Application Access Token | Theft of OAuth tokens from compromised Salesloft GitHub account, later used against downstream integrations | Confirmed |
+| Discovery | — | Guest user permission enumeration | Querying Salesforce CRM objects without authentication where guest profiles have excessive permissions | Confirmed |
+| Collection | T1213 | Data from Information Repositories | Bulk exfiltration of CRM customer data from compromised Salesforce instances | Confirmed |
+| Exfiltration | T1567 | Exfiltration Over Web Service | Data exfiltrated via legitimate SaaS API access rather than custom malware channels | Assessed |
+| Impact | T1657 | Financial Theft (extortion) | Public leak-site extortion model with ransom deadlines, following data theft | Confirmed |
+
+Note on evidence provenance: entries marked "Confirmed" are corroborated by official vendor/platform advisories (Salesforce, FINRA) or named vendor threat intelligence (Google TIG, Microsoft); entries marked "Assessed" rely on pattern consistency across multiple secondary threat-profile sources rather than a single definitive technical disclosure.

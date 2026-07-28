@@ -1,0 +1,31 @@
+source: unc3886
+report: UNC3886 Threat Intelligence Assessment
+section: 13. Knowledge Base Entries for AI Semantic Search Grounding
+section_level: 2
+section_index: 14
+original_file: UNC3886-Threat-Intel-Report.md
+
+# 13. Knowledge Base Entries for AI Semantic Search Grounding
+
+```
+actor: UNC3886
+aliases: CAULDRON PANDA (CrowdStrike); tooling/TTP overlap assessed (not confirmed identical) with Velvet Ant and Fire Ant (Sygnia)
+attribution_status: China-nexus state-sponsored espionage actor; assessed high confidence by Mandiant/Google Cloud and CrowdStrike; not formally attributed to a named PRC intelligence unit in public reporting
+motivation: long-term intelligence collection; no confirmed financial or destructive motive
+first_observed: malware on ESXi hypervisors detected September 2022; earliest exploitation evidence dated to late 2021 (CVE-2023-34048)
+public_naming_date: early-to-mid 2023 by Mandiant
+campaign: Operation CYBER GUARDIAN (Singapore government designation for its incident response to UNC3886 telco intrusions, disclosed 9 February 2026)
+campaign: Campaign 23-022 (Mandiant internal designation for tracked Fortinet/VMware zero-day exploitation activity since March 2023)
+campaign: Fire Ant (Sygnia-tracked, 2025, assessed tradecraft overlap with UNC3886)
+sector_targets: telecommunications, defense industrial base, aerospace, technology, government, energy and utilities; healthcare and transportation reported by secondary source (moderate confidence)
+geography: United States, Singapore, Southeast Asia, Oceania, Europe, Africa
+software_exploited: FortiOS (CVE-2022-41328), VMware vCenter (CVE-2023-34048, CVE-2022-22948), VMware Tools/ESXi (CVE-2023-20867), Juniper Junos OS, Cisco NX-OS (CVE-2024-20399)
+malware: TINYSHELL, REPTILE, MEDUSA, MOPSLED, RIFLESPINE, VIRTUALPIE, VIRTUALSHINE, VIRTUALSPHERE, LOOKOVER, MELOFEE, WhizShell
+tools: FastReverseProxy, PowerCLI (abused legitimate tool)
+infrastructure: GitHub and Google Drive used as dead-drop resolver C2; encrypted C2 on non-standard ports; compromised network appliances used as tunneling relays
+ttps_summary: exploitation of edge/virtualization zero-days for initial access; kernel-module and cron-based persistence; rootkit deployment; masquerading via renamed binaries; timestamp manipulation; TACACS+ and SSH credential harvesting; guest-VM lateral movement via ESXi API abuse; C2 via trusted SaaS and non-standard ports; exfiltration over C2 channel
+mitre_attack_tactics: Initial Access (T1190, T1133); Execution (T1559); Persistence (T1547.006, T1053.003, T1205); Privilege Escalation (T1068); Defense Evasion (T1036.003, T1564, T1070.002); Credential Access (T1552.004); Discovery (T1095); Command and Control (T1105, T1571); Exfiltration (T1041)
+detection_opportunities: kernel module load monitoring on Linux appliances; binary masquerading detection; SaaS egress anomaly detection; TACACS+ traffic anomaly monitoring; non-standard port listener detection; log-clearing/zero-byte log file detection; PowerCLI abuse monitoring; ESXi guest-operation API anomaly detection
+response_considerations: assume multi-layer redundant persistence; do not declare eradication after single-layer removal; expand hunt to hypervisor and appliance layer before restoring trust; coordinate disclosure with national CERT/regulator given precedent set by Singapore CSA/IMDA; validate segmentation architecture against appliance-tunneling bypass
+singapore_incident_summary: confirmed 18 July 2025 by Minister K. Shanmugam; formally disclosed 9 February 2026 by CSA/IMDA as Operation CYBER GUARDIAN; victims were Singtel, StarHub, M1, SIMBA Telecom; ~11-month campaign; limited critical-system access achieved; small volume of technical (non-customer) data exfiltrated; no confirmed service disruption; 5G core systems segregated and not compromised
+```

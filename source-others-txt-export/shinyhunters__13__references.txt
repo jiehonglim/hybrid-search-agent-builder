@@ -1,0 +1,17 @@
+source: shinyhunters
+report: ShinyHunters Threat Actor Assessment
+section: References
+section_level: 2
+section_index: 13
+original_file: shinyhunters.md
+
+# References
+
+- **ShinyHunters 'does not like Salesforce at all'** — The Register, direct actor interview / news report, 2025-11-20. https://www.theregister.com/security/2025/11/21/shinyhunters-does-not-like-salesforce-at-all/2872485
+- **ShinyHunters claims yet another Salesforce customers breach** — The Register, direct actor interview / news report, 2026-03-08. https://www.theregister.com/security/2026/03/09/shinyhunters-claims-yet-another-salesforce-customers-breach/5220118
+- **Cybersecurity Alert - Salesforce Experience Cloud Security Incident** — Financial Industry Regulatory Authority (FINRA), official regulatory advisory, undated (2026). https://www.finra.org/rules-guidance/guidance/cybersecurity-alert-salesforce-experience-cloud-security-incident
+- **ShinyHunters claims new campaign targeting Salesforce (Aura data breach)** — Help Net Security, secondary technical reporting, 2026-03-10. https://www.helpnetsecurity.com/2026/03/11/shinyhunters-salesforce-aura-data-breach/
+- **Technical Advisory: ShinyHunters Breach of Instructure Canvas LMS** — Bitdefender, vendor technical advisory, 2026-05-07. https://businessinsights.bitdefender.com/technical-advisory-shinyhunters-breach-instructure-canvas-lms
+- **ShinyHunters: Threat Actor Profile** — BreachNews, threat actor profile / secondary reporting, 2026-03-29. https://breachnews.com/threat-actors/shinyhunters/
+- **Microsoft Maps Three Salesforce Attack Paths Tied to a Year of ShinyHunters Activity** — The Hacker News (reporting on Microsoft research), secondary reporting of vendor primary research, 2026-07-13. https://thehackernews.com/2026/07/microsoft-maps-year-long-shinyhunters.html
+- **ShinyHunters: A Threat Profile** — Valicyber, vendor threat actor profile, 2025-11-10. https://valicyber.com/resources/shinyhunters/
