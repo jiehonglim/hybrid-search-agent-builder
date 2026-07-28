@@ -491,9 +491,15 @@ Agent Builder management APIs are **Kibana** APIs (`$KIBANA_URL`), not the Elast
 2. **Create tool** → type **Index search**.
 3. Target Pattern: `osint-report`
 4. Row limit: `10`
-5. Custom Instructions: `Search index pattern osint-report. Return section text with source: and section: lines. Prefer content_jina for conceptual questions. Include exact MITRE IDs, malware names, and product brands in the query when the user supplies them. The returned snippets are usually enough to answer — do not require a second document-by-id fetch. Never invent CVEs, IOCs, or attribution.`
+5. Custom Instructions: 
+```text
+Search index pattern osint-report. Return section text with source: and section: lines. Prefer content_jina for conceptual questions. Include exact MITRE IDs, malware names, and product brands in the query when the user supplies them. The returned snippets are usually enough to answer — do not require a second document-by-id fetch. Never invent CVEs, IOCs, or attribution.
+```
 6. Tool ID: `osint-index-search`
-7. Description: `Search the osint-report knowledge base (UNC3886, ShinyHunters, OpenAI-Hugging Face section files). Use for TTPs, malware names, SaaS abuse, AI supply-chain incident questions, Singapore telco / CYBER GUARDIAN impact, and detection ideas. Prefer semantic retrieval for natural language; use exact lexical cues for MITRE IDs and malware family names. Always distinguish Confirmed vs Assessed.`
+7. Description: 
+```text
+Search the osint-report knowledge base (UNC3886, ShinyHunters, OpenAI-Hugging Face section files). Use for TTPs, malware names, SaaS abuse, AI supply-chain incident questions, Singapore telco / CYBER GUARDIAN impact, and detection ideas. Prefer semantic retrieval for natural language; use exact lexical cues for MITRE IDs and malware family names. Always distinguish Confirmed vs Assessed.
+```
 8. Add labels: `"cti", "osint", "workshop"`
 
 #### API path
@@ -527,7 +533,10 @@ curl -s -X POST "${KIBANA_URL}/api/agent_builder/tools" \
 1. Open **Agent Builder** → **Skills** → **Create**.
 2. Skill ID: `osint-cti-research`
 3. Name: `OSINT CTI Research`
-4. Description: `Deep analyst research across the osint-report corpus: kill chain, MITRE mapping, malware, SaaS abuse, AI supply-chain incident detail, detection ideas. Use for technical CTI questions.`
+4. Description: 
+```text
+Deep analyst research across the osint-report corpus: kill chain, MITRE mapping, malware, SaaS abuse, AI supply-chain incident detail, detection ideas. Use for technical CTI questions.
+```
 5. Content — copy the block below into the skill content field:
 
 ```text
@@ -589,7 +598,10 @@ curl -s -X POST "${KIBANA_URL}/api/agent_builder/skills" \
 1. Open **Agent Builder** → **Skills** → **Create**.
 2. Skill ID: `osint-ciso-brief`
 3. Name: `OSINT CISO Brief`
-4. Description: `Draft executive communications or board-style briefs from the osint-report corpus. Use when the user asks for a brief, board paper, or plain-English summary.`
+4. Description: 
+```text
+Draft executive communications or board-style briefs from the osint-report corpus. Use when the user asks for a brief, board paper, or plain-English summary.
+```
 5. Content — copy the block below into the skill content field:
 
 ```text
@@ -641,7 +653,10 @@ curl -s -X POST "${KIBANA_URL}/api/agent_builder/skills" \
 1. Open **Agent Builder** → **Create agent**.
 2. Agent ID: `osint-threat-intel-analyst`
 3. Name: `OSINT Threat Intel Analyst`
-4. Description: `Answers questions from the osint-report multi-file knowledge base (UNC3886, ShinyHunters, OpenAI-Hugging Face). Built for SI/MSSP SOC briefings — Confirmed vs Assessed, gap honesty, hybrid retrieval bias.`
+4. Description: 
+```text
+Answers questions from the osint-report multi-file knowledge base (UNC3886, ShinyHunters, OpenAI-Hugging Face). Built for SI/MSSP SOC briefings — Confirmed vs Assessed, gap honesty, hybrid retrieval bias.
+```
 5. Labels: `cti`, `osint`, `workshop`, `soc`
 6. Avatar color (optional): `#1D4ED8`
 7. Avatar symbol (optional): `OS`
